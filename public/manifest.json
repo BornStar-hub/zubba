@@ -1,0 +1,10 @@
+{
+  "name": "ZUBBA",
+  "short_name": "ZUBBA",
+  "description": "Local rides, made accountable",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#090909",
+  "theme_color": "#090909",
+  "icons": []
+}
